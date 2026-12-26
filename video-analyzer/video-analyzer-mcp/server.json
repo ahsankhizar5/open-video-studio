@@ -1,0 +1,46 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.BrightWayAI/video-analyzer",
+  "description": "Turn any video link into a shot-by-shot storyboard: frames, transcript and a style fingerprint.",
+  "version": "0.3.0",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "video-analyzer-mcp",
+      "version": "0.3.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/BrightWayAI/video-analyzer",
+    "source": "github"
+  },
+  "tools": [
+    {
+      "name": "video_analyze",
+      "description": "Full breakdown: shot-by-shot storyboard with frames, Claude Vision descriptions, transcript, contact sheet and stylistic fingerprint"
+    },
+    {
+      "name": "video_extract_frames",
+      "description": "Extract one representative frame per shot using scene detection (or fixed intervals)"
+    },
+    {
+      "name": "video_transcribe",
+      "description": "Timestamped transcript of a video's audio (Whisper, runs locally)"
+    },
+    {
+      "name": "video_fingerprint",
+      "description": "8-field Stylistic Fingerprint v3: rendering, world, characters, narrative, abstraction, density, editing, tone"
+    },
+    {
+      "name": "video_compare",
+      "description": "Compare two videos side by side: fingerprint, pacing, hook and structure, plus what each could borrow from the other (hosted)"
+    },
+    {
+      "name": "video_check_deps",
+      "description": "Verify FFmpeg, Whisper and the other local dependencies are installed (local installs only)"
+    }
+  ]
+}

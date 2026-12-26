@@ -1,0 +1,34 @@
+# Output files (user-generated)
+output/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# macOS
+.DS_Store
+
+# Claude Code
+.claude/
+
+# Whisper model cache
+*.pt
+
+# Credentials
+cookies.txt
+
+# Local storyboard outputs
+storyboards/
+todays-storyboards/
+BLVD/
+
+# MCP server build artifacts
+video-analyzer-mcp/.venv/
+video-analyzer-mcp/dist/
+video-analyzer-mcp/.mcpregistry_*
+
+# Slack MCP caches (workspace user/channel data)
+.users_cache.json
+.channels_cache_v2.json

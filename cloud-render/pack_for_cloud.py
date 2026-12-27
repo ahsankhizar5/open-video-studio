@@ -85,6 +85,15 @@ def build_bundle(
             zf.writestr("render_config.json", json.dumps(config, indent=2))
             zf.write(src_entry, arcname=entry_path.name)
 
+            # Auto-bundle reusable Blender Mode 2 Cinema Kit if referenced by a Python scene script
+            mode2_kit = Path(__file__).resolve().parent.parent / "studio" / "blender_mode2_kit.py"
+            if mode == "python" and mode2_kit.is_file():
+                try:
+                    if "blender_mode2_kit" in src_entry.read_text(encoding="utf-8", errors="ignore"):
+                        zf.write(mode2_kit, arcname="blender_mode2_kit.py")
+                except Exception:
+                    pass
+
             if assets_dir:
                 if not assets_dir.is_dir():
                     raise FileNotFoundError(f"Assets directory not found: {assets_dir}")

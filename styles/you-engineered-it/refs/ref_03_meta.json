@@ -1,0 +1,151 @@
+{
+  "ref": "ref_03",
+  "source": "https://youtube.com/shorts/iz9LCZ2yiNg",
+  "title": "How a road at the bottom of the sea works explained in a simple way",
+  "duration": 69.7,
+  "dimensions": "720x1280 (9:16 vertical)",
+  "shots_count": 22,
+  "pacing": {
+    "shots": 22,
+    "cuts_per_minute": 18.1,
+    "average_shot_seconds": 3.17,
+    "median_shot_seconds": 1.55,
+    "shortest_shot_seconds": 0.37,
+    "longest_shot_seconds": 23.3,
+    "first_cut_at_seconds": 1.7,
+    "pace": "Moderate",
+    "cuts_per_10s_window": [
+      2,
+      0,
+      1,
+      4,
+      2,
+      8,
+      4
+    ],
+    "words_per_minute": 243,
+    "speech_share_of_runtime": 1.0,
+    "hook": {
+      "seconds": 3.0,
+      "shots": 3,
+      "words_spoken": 26,
+      "first_spoken_line": "There's a road in France that the ocean takes back twice a day.",
+      "first_words_at_seconds": 0.0,
+      "on_screen_text": null,
+      "opening_frame": null
+    }
+  },
+  "transcript": "There's a road in France that the ocean takes back twice a day. It's called the Passage du Gua, two and a half miles of pavement, laid straight across the bottom of the sea, from the mainland to an island. But how do you build a road on the sea floor? You wait. Twice a day, the tide pulls the water out of the bay and a strip of sand appears. This is the causeway. In the 1920s, workers paved it with stone. They could only work for a few hours at low tide, so it took them five years. But the sea always comes back. So you get a window about an hour and a half before low tide and an hour and a half after. This is the crossing time. Miss it, and the water comes back faster than you think. First, it covers the pavement, then your tires, then your doors. At high tide, the road is under 13 feet of water. So every few hundred yards, there's a tall pole with a ladder and a little platform on top. These are the refuge towers. You climb up, you sit there, and you watch your car disappear for hours. The towers save people, they don't save cars. But the road has another trick. Wet stone and seed make it as slippery as ice. In 1999, the Tour de France raced across it and a huge pile up wreck the race for the favorites. And once a year, runners line up to race the tide across it. Today, there's a bridge to the island, but people still come to drive on the bottom of the sea. Just check the clock first.",
+  "shots": [
+    {
+      "shot": 1,
+      "time": "0:00-0:01",
+      "dialogue": "SPEAKER: \"There's a road in France that the ocean takes back twice a day.\""
+    },
+    {
+      "shot": 2,
+      "time": "0:01-0:02",
+      "dialogue": "SPEAKER: \"There's a road in France that the ocean takes back twice a day.\""
+    },
+    {
+      "shot": 3,
+      "time": "0:02-0:25",
+      "dialogue": "SPEAKER: \"There's a road in France that the ocean takes back twice a day.\" SPEAKER: \"It's called the Passage du Gua, two and a half miles of pavement,\" SPEAKER: \"laid straight across the bottom of the sea, from the mainland to an island.\" SPEAKER: \"But how do you build a road on the sea floor?\" SPEAKER: \"You wait.\" SPEAKER: \"Twice a day, the tide pulls the water out of the bay and a strip of sand appears.\" SPEAKER: \"This is the causeway.\" SPEAKER: \"In the 1920s, workers paved it with stone.\" SPEAKER: \"They could only work for a few hours at low tide, so it took them five years.\" SPEAKER: \"But the sea always comes back.\""
+    },
+    {
+      "shot": 4,
+      "time": "0:25-0:31",
+      "dialogue": "SPEAKER: \"So you get a window about an hour and a half before low tide and an hour and a half after.\" SPEAKER: \"This is the crossing time.\""
+    },
+    {
+      "shot": 5,
+      "time": "0:31-0:31",
+      "dialogue": "SPEAKER: \"This is the crossing time.\" SPEAKER: \"Miss it, and the water comes back faster than you think.\""
+    },
+    {
+      "shot": 6,
+      "time": "0:31-0:31",
+      "dialogue": "SPEAKER: \"Miss it, and the water comes back faster than you think.\""
+    },
+    {
+      "shot": 7,
+      "time": "0:31-0:37",
+      "dialogue": "SPEAKER: \"Miss it, and the water comes back faster than you think.\" SPEAKER: \"First, it covers the pavement, then your tires,\" SPEAKER: \"then your doors.\" SPEAKER: \"At high tide, the road is under 13 feet of water.\""
+    },
+    {
+      "shot": 8,
+      "time": "0:37-0:40",
+      "dialogue": "SPEAKER: \"At high tide, the road is under 13 feet of water.\" SPEAKER: \"So every few hundred yards, there's a tall pole\""
+    },
+    {
+      "shot": 9,
+      "time": "0:40-0:47",
+      "dialogue": "SPEAKER: \"So every few hundred yards, there's a tall pole\" SPEAKER: \"with a ladder and a little platform on top.\" SPEAKER: \"These are the refuge towers.\" SPEAKER: \"You climb up, you sit there,\" SPEAKER: \"and you watch your car disappear for hours.\""
+    },
+    {
+      "shot": 10,
+      "time": "0:47-0:51",
+      "dialogue": "SPEAKER: \"and you watch your car disappear for hours.\" SPEAKER: \"The towers save people, they don't save cars.\" SPEAKER: \"But the road has another trick.\""
+    },
+    {
+      "shot": 11,
+      "time": "0:51-0:53",
+      "dialogue": "SPEAKER: \"But the road has another trick.\""
+    },
+    {
+      "shot": 12,
+      "time": "0:53-0:53",
+      "dialogue": "SPEAKER: \"But the road has another trick.\" SPEAKER: \"Wet stone and seed make it as slippery as ice.\""
+    },
+    {
+      "shot": 13,
+      "time": "0:53-0:54",
+      "dialogue": "SPEAKER: \"Wet stone and seed make it as slippery as ice.\""
+    },
+    {
+      "shot": 14,
+      "time": "0:54-0:55",
+      "dialogue": "SPEAKER: \"Wet stone and seed make it as slippery as ice.\""
+    },
+    {
+      "shot": 15,
+      "time": "0:55-0:56",
+      "dialogue": "SPEAKER: \"Wet stone and seed make it as slippery as ice.\" SPEAKER: \"In 1999, the Tour de France raced across it\""
+    },
+    {
+      "shot": 16,
+      "time": "0:56-0:59",
+      "dialogue": "SPEAKER: \"In 1999, the Tour de France raced across it\" SPEAKER: \"and a huge pile up wreck the race for the favorites.\""
+    },
+    {
+      "shot": 17,
+      "time": "0:59-0:59",
+      "dialogue": "SPEAKER: \"and a huge pile up wreck the race for the favorites.\""
+    },
+    {
+      "shot": 18,
+      "time": "0:59-1:01",
+      "dialogue": "SPEAKER: \"and a huge pile up wreck the race for the favorites.\""
+    },
+    {
+      "shot": 19,
+      "time": "1:01-1:03",
+      "dialogue": "SPEAKER: \"and a huge pile up wreck the race for the favorites.\" SPEAKER: \"And once a year, runners line up to race the tide across it.\""
+    },
+    {
+      "shot": 20,
+      "time": "1:03-1:04",
+      "dialogue": "SPEAKER: \"And once a year, runners line up to race the tide across it.\" SPEAKER: \"Today, there's a bridge to the island,\""
+    },
+    {
+      "shot": 21,
+      "time": "1:04-1:06",
+      "dialogue": "SPEAKER: \"Today, there's a bridge to the island,\" SPEAKER: \"but people still come to drive on the bottom of the sea.\""
+    },
+    {
+      "shot": 22,
+      "time": "1:06-1:09",
+      "dialogue": "SPEAKER: \"but people still come to drive on the bottom of the sea.\" SPEAKER: \"Just check the clock first.\""
+    }
+  ]
+}

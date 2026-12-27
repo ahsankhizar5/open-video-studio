@@ -1,0 +1,122 @@
+{
+  "ref": "ref_02",
+  "source": "https://youtube.com/shorts/BGn4QKAZBFE",
+  "title": "How a car with no gearbox works explained in a simple way",
+  "duration": 78.4,
+  "dimensions": "720x1280 (9:16 vertical)",
+  "shots_count": 16,
+  "pacing": {
+    "shots": 16,
+    "cuts_per_minute": 11.5,
+    "average_shot_seconds": 4.9,
+    "median_shot_seconds": 3.38,
+    "shortest_shot_seconds": 0.9,
+    "longest_shot_seconds": 13.73,
+    "first_cut_at_seconds": 10.2,
+    "pace": "Moderate",
+    "cuts_per_10s_window": [
+      0,
+      4,
+      3,
+      2,
+      0,
+      2,
+      2,
+      2
+    ],
+    "words_per_minute": 215,
+    "speech_share_of_runtime": 0.99,
+    "hook": {
+      "seconds": 3.0,
+      "shots": 1,
+      "words_spoken": 19,
+      "first_spoken_line": "This car is stuck in seventh gear, forever.",
+      "first_words_at_seconds": 0.0,
+      "on_screen_text": null,
+      "opening_frame": null
+    }
+  },
+  "transcript": "This car is stuck in seventh gear, forever. It has no first gear, no second, no gearbox at all, and it still does 250 miles an hour. This is the Conex Egg Regera, but why would anyone throw the gearbox away? Because a gearbox is heavy, and every shift is a moment with no power. So the engine, a twin turbo V8 with 1100 horsepower, is connected almost straight to the rear wheels through one single gear. This is direct drive, but try pulling away from a red light in seventh. A normal car just shudders and stalls. So, at each rear wheel sits an electric motor, and electric motors pull their hardest from zero. These are the wheel motors. Below 30 miles an hour, they do all the work. But at some point, the engine has to join in. So, between the engine and the wheels, there's a sealed donut filled with oil. One half spins with the engine, the other with the wheels, and the oil drags one along with the other. This is the hydraulic coupling. It slips at low speed, like a soft clutch, and then locks solid. From there, it's one long endless pull. No shifts, no pauses. The speed just climbs until the engine runs out of revs, but a V8 is weak at low RPM, so a third electric motor sits right on the engine and fills in the gaps. This is torque-filled, together 1,500 horsepower. And reverse? There's no reverse gear either. The electric motor just spin backwards. One gear, three motors, and a car that never shifts. And your car? It has eight gears, and it still can't keep up.",
+  "shots": [
+    {
+      "shot": 1,
+      "time": "0:00-0:10",
+      "dialogue": "SPEAKER: \"This car is stuck in seventh gear, forever.\" SPEAKER: \"It has no first gear, no second, no gearbox at all,\" SPEAKER: \"and it still does 250 miles an hour.\" SPEAKER: \"This is the Conex Egg Regera,\" SPEAKER: \"but why would anyone throw the gearbox away?\""
+    },
+    {
+      "shot": 2,
+      "time": "0:10-0:13",
+      "dialogue": "SPEAKER: \"but why would anyone throw the gearbox away?\" SPEAKER: \"Because a gearbox is heavy,\" SPEAKER: \"and every shift is a moment with no power.\""
+    },
+    {
+      "shot": 3,
+      "time": "0:13-0:16",
+      "dialogue": "SPEAKER: \"and every shift is a moment with no power.\" SPEAKER: \"So the engine, a twin turbo V8 with 1100 horsepower,\""
+    },
+    {
+      "shot": 4,
+      "time": "0:16-0:16",
+      "dialogue": "SPEAKER: \"So the engine, a twin turbo V8 with 1100 horsepower,\""
+    },
+    {
+      "shot": 5,
+      "time": "0:16-0:24",
+      "dialogue": "SPEAKER: \"So the engine, a twin turbo V8 with 1100 horsepower,\" SPEAKER: \"is connected almost straight to the rear wheels\" SPEAKER: \"through one single gear.\" SPEAKER: \"This is direct drive,\" SPEAKER: \"but try pulling away from a red light in seventh.\""
+    },
+    {
+      "shot": 6,
+      "time": "0:24-0:26",
+      "dialogue": "SPEAKER: \"but try pulling away from a red light in seventh.\""
+    },
+    {
+      "shot": 7,
+      "time": "0:26-0:29",
+      "dialogue": "SPEAKER: \"but try pulling away from a red light in seventh.\" SPEAKER: \"A normal car just shudders and stalls.\" SPEAKER: \"So, at each rear wheel sits an electric motor,\""
+    },
+    {
+      "shot": 8,
+      "time": "0:29-0:35",
+      "dialogue": "SPEAKER: \"So, at each rear wheel sits an electric motor,\" SPEAKER: \"and electric motors pull their hardest from zero.\" SPEAKER: \"These are the wheel motors.\" SPEAKER: \"Below 30 miles an hour, they do all the work.\""
+    },
+    {
+      "shot": 9,
+      "time": "0:35-0:38",
+      "dialogue": "SPEAKER: \"Below 30 miles an hour, they do all the work.\" SPEAKER: \"But at some point, the engine has to join in.\""
+    },
+    {
+      "shot": 10,
+      "time": "0:38-0:52",
+      "dialogue": "SPEAKER: \"But at some point, the engine has to join in.\" SPEAKER: \"So, between the engine and the wheels,\" SPEAKER: \"there's a sealed donut filled with oil.\" SPEAKER: \"One half spins with the engine, the other with the wheels,\" SPEAKER: \"and the oil drags one along with the other.\" SPEAKER: \"This is the hydraulic coupling.\" SPEAKER: \"It slips at low speed, like a soft clutch,\" SPEAKER: \"and then locks solid.\" SPEAKER: \"From there, it's one long endless pull.\""
+    },
+    {
+      "shot": 11,
+      "time": "0:52-0:59",
+      "dialogue": "SPEAKER: \"From there, it's one long endless pull.\" SPEAKER: \"No shifts, no pauses.\" SPEAKER: \"The speed just climbs until the engine runs out\" SPEAKER: \"of revs, but a V8 is weak at low RPM, so a third electric motor sits right on the engine\""
+    },
+    {
+      "shot": 12,
+      "time": "0:59-1:06",
+      "dialogue": "SPEAKER: \"of revs, but a V8 is weak at low RPM, so a third electric motor sits right on the engine\" SPEAKER: \"and fills in the gaps.\" SPEAKER: \"This is torque-filled, together 1,500 horsepower.\""
+    },
+    {
+      "shot": 13,
+      "time": "1:06-1:08",
+      "dialogue": "SPEAKER: \"This is torque-filled, together 1,500 horsepower.\""
+    },
+    {
+      "shot": 14,
+      "time": "1:08-1:12",
+      "dialogue": "SPEAKER: \"This is torque-filled, together 1,500 horsepower.\" SPEAKER: \"And reverse?\" SPEAKER: \"There's no reverse gear either.\" SPEAKER: \"The electric motor just spin backwards.\""
+    },
+    {
+      "shot": 15,
+      "time": "1:12-1:15",
+      "dialogue": "SPEAKER: \"The electric motor just spin backwards.\" SPEAKER: \"One gear, three motors, and a car that never shifts.\" SPEAKER: \"And your car?\""
+    },
+    {
+      "shot": 16,
+      "time": "1:15-1:18",
+      "dialogue": "SPEAKER: \"And your car?\" SPEAKER: \"It has eight gears, and it still can't keep up.\""
+    }
+  ]
+}

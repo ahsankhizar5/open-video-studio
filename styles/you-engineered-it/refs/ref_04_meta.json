@@ -1,0 +1,333 @@
+{
+  "ref": "ref_04",
+  "source": "https://youtube.com/shorts/spP6pTGS-XI",
+  "title": "Your dream car if you were born in 2009 explained in a simple way",
+  "duration": 85.0,
+  "dimensions": "720x1280 (9:16 vertical)",
+  "shots_count": 58,
+  "pacing": {
+    "shots": 58,
+    "cuts_per_minute": 40.2,
+    "average_shot_seconds": 1.47,
+    "median_shot_seconds": 1.48,
+    "shortest_shot_seconds": 0.03,
+    "longest_shot_seconds": 3.47,
+    "first_cut_at_seconds": 0.93,
+    "pace": "Very fast (social-native rapid cutting)",
+    "cuts_per_10s_window": [
+      7,
+      6,
+      8,
+      7,
+      6,
+      6,
+      7,
+      6,
+      4
+    ],
+    "words_per_minute": 190,
+    "speech_share_of_runtime": 1.0,
+    "hook": {
+      "seconds": 3.0,
+      "shots": 3,
+      "words_spoken": 18,
+      "first_spoken_line": "If you could only have one car, but it has to be from the year you were born.",
+      "first_words_at_seconds": 0.0,
+      "on_screen_text": null,
+      "opening_frame": null
+    }
+  },
+  "transcript": "If you could only have one car, but it has to be from the year you were born. What car are you taking? Let's say you were born in 2009, the year of Minecraft, Avatar, Modern Warfare 2, and a garage full of engines that love to scream. The Lexus LFA, AV-10, built with Yamaha, and it revs so fast that a normal needle can't keep up. So they gave it a digital one. Only 500 were made. The Ferrari 458 Italia, a V8 with no turbos, 562 horsepower, and a red line at 9,000. The Mercedes SLS AMG. The goal-wing doors are back for the first time since the 50s. The Chevrolet Corvette ZR-1, 638 horsepower, 205 miles an hour, and a window in the hood so you can stare at the engine. The Chevrolet Camaro SS, seven years after it died, Bumblebee brought it back. The Cadillac CTS-V, a luxury sedan that lapped the Nurburgring in under eight minutes. The Nissan 370-Z, the first manual car in the world that blips the throttle for you. The Lamborghini Mercilago Super Veloce, a V12, 670 horsepower, and 100 kilos thrown in the trash. The Aston Martin 177, 750 horsepower, over a million pounds, and the name tells you how many they built, and the Ford Focus RS, 300 horsepower, all of it through the front wheels. Good luck! 10 Legends? One parking spot. Me? I'm taking the LFA, because nothing else on this list sounds like that. But it's your garage, and your birth year, so which one are you taking? Tell me your year in the comments.",
+  "shots": [
+    {
+      "shot": 1,
+      "time": "0:00-0:00",
+      "dialogue": "SPEAKER: \"If you could only have one car, but it has to be from the year you were born.\""
+    },
+    {
+      "shot": 2,
+      "time": "0:00-0:01",
+      "dialogue": "SPEAKER: \"If you could only have one car, but it has to be from the year you were born.\""
+    },
+    {
+      "shot": 3,
+      "time": "0:01-0:03",
+      "dialogue": "SPEAKER: \"If you could only have one car, but it has to be from the year you were born.\""
+    },
+    {
+      "shot": 4,
+      "time": "0:03-0:06",
+      "dialogue": "SPEAKER: \"If you could only have one car, but it has to be from the year you were born.\" SPEAKER: \"What car are you taking?\" SPEAKER: \"Let's say you were born in 2009, the year of Minecraft, Avatar, Modern Warfare 2, and\""
+    },
+    {
+      "shot": 5,
+      "time": "0:06-0:07",
+      "dialogue": "SPEAKER: \"Let's say you were born in 2009, the year of Minecraft, Avatar, Modern Warfare 2, and\""
+    },
+    {
+      "shot": 6,
+      "time": "0:07-0:08",
+      "dialogue": "SPEAKER: \"Let's say you were born in 2009, the year of Minecraft, Avatar, Modern Warfare 2, and\""
+    },
+    {
+      "shot": 7,
+      "time": "0:08-0:09",
+      "dialogue": "SPEAKER: \"Let's say you were born in 2009, the year of Minecraft, Avatar, Modern Warfare 2, and\""
+    },
+    {
+      "shot": 8,
+      "time": "0:09-0:10",
+      "dialogue": "SPEAKER: \"Let's say you were born in 2009, the year of Minecraft, Avatar, Modern Warfare 2, and\" SPEAKER: \"a garage full of engines that love to scream.\""
+    },
+    {
+      "shot": 9,
+      "time": "0:10-0:11",
+      "dialogue": "SPEAKER: \"a garage full of engines that love to scream.\""
+    },
+    {
+      "shot": 10,
+      "time": "0:11-0:13",
+      "dialogue": "SPEAKER: \"a garage full of engines that love to scream.\" SPEAKER: \"The Lexus LFA, AV-10, built with Yamaha, and it revs so fast that a normal needle can't\""
+    },
+    {
+      "shot": 11,
+      "time": "0:13-0:14",
+      "dialogue": "SPEAKER: \"The Lexus LFA, AV-10, built with Yamaha, and it revs so fast that a normal needle can't\""
+    },
+    {
+      "shot": 12,
+      "time": "0:14-0:17",
+      "dialogue": "SPEAKER: \"The Lexus LFA, AV-10, built with Yamaha, and it revs so fast that a normal needle can't\" SPEAKER: \"keep up.\""
+    },
+    {
+      "shot": 13,
+      "time": "0:17-0:18",
+      "dialogue": "SPEAKER: \"keep up.\" SPEAKER: \"So they gave it a digital one.\""
+    },
+    {
+      "shot": 14,
+      "time": "0:18-0:20",
+      "dialogue": "SPEAKER: \"So they gave it a digital one.\" SPEAKER: \"Only 500 were made.\""
+    },
+    {
+      "shot": 15,
+      "time": "0:20-0:20",
+      "dialogue": "SPEAKER: \"Only 500 were made.\" SPEAKER: \"The Ferrari 458 Italia, a V8 with no turbos, 562 horsepower, and a red line at 9,000.\""
+    },
+    {
+      "shot": 16,
+      "time": "0:20-0:21",
+      "dialogue": "SPEAKER: \"The Ferrari 458 Italia, a V8 with no turbos, 562 horsepower, and a red line at 9,000.\""
+    },
+    {
+      "shot": 17,
+      "time": "0:21-0:22",
+      "dialogue": "SPEAKER: \"The Ferrari 458 Italia, a V8 with no turbos, 562 horsepower, and a red line at 9,000.\""
+    },
+    {
+      "shot": 18,
+      "time": "0:22-0:23",
+      "dialogue": "SPEAKER: \"The Ferrari 458 Italia, a V8 with no turbos, 562 horsepower, and a red line at 9,000.\""
+    },
+    {
+      "shot": 19,
+      "time": "0:23-0:25",
+      "dialogue": "SPEAKER: \"The Ferrari 458 Italia, a V8 with no turbos, 562 horsepower, and a red line at 9,000.\""
+    },
+    {
+      "shot": 20,
+      "time": "0:25-0:27",
+      "dialogue": "SPEAKER: \"The Ferrari 458 Italia, a V8 with no turbos, 562 horsepower, and a red line at 9,000.\""
+    },
+    {
+      "shot": 21,
+      "time": "0:27-0:29",
+      "dialogue": "SPEAKER: \"The Ferrari 458 Italia, a V8 with no turbos, 562 horsepower, and a red line at 9,000.\" SPEAKER: \"The Mercedes SLS AMG.\""
+    },
+    {
+      "shot": 22,
+      "time": "0:29-0:31",
+      "dialogue": "SPEAKER: \"The Mercedes SLS AMG.\" SPEAKER: \"The goal-wing doors are back for the first time since the 50s.\""
+    },
+    {
+      "shot": 23,
+      "time": "0:31-0:32",
+      "dialogue": "SPEAKER: \"The goal-wing doors are back for the first time since the 50s.\""
+    },
+    {
+      "shot": 24,
+      "time": "0:32-0:34",
+      "dialogue": "SPEAKER: \"The goal-wing doors are back for the first time since the 50s.\" SPEAKER: \"The Chevrolet Corvette ZR-1, 638 horsepower, 205 miles an hour, and a window in the hood\""
+    },
+    {
+      "shot": 25,
+      "time": "0:34-0:34",
+      "dialogue": "SPEAKER: \"The Chevrolet Corvette ZR-1, 638 horsepower, 205 miles an hour, and a window in the hood\""
+    },
+    {
+      "shot": 26,
+      "time": "0:34-0:38",
+      "dialogue": "SPEAKER: \"The Chevrolet Corvette ZR-1, 638 horsepower, 205 miles an hour, and a window in the hood\""
+    },
+    {
+      "shot": 27,
+      "time": "0:38-0:38",
+      "dialogue": "SPEAKER: \"The Chevrolet Corvette ZR-1, 638 horsepower, 205 miles an hour, and a window in the hood\""
+    },
+    {
+      "shot": 28,
+      "time": "0:38-0:39",
+      "dialogue": "SPEAKER: \"The Chevrolet Corvette ZR-1, 638 horsepower, 205 miles an hour, and a window in the hood\" SPEAKER: \"so you can stare at the engine.\""
+    },
+    {
+      "shot": 29,
+      "time": "0:39-0:40",
+      "dialogue": "SPEAKER: \"so you can stare at the engine.\""
+    },
+    {
+      "shot": 30,
+      "time": "0:40-0:42",
+      "dialogue": "SPEAKER: \"so you can stare at the engine.\" SPEAKER: \"The Chevrolet Camaro SS, seven years after it died, Bumblebee brought it back.\""
+    },
+    {
+      "shot": 31,
+      "time": "0:42-0:43",
+      "dialogue": "SPEAKER: \"The Chevrolet Camaro SS, seven years after it died, Bumblebee brought it back.\""
+    },
+    {
+      "shot": 32,
+      "time": "0:43-0:44",
+      "dialogue": "SPEAKER: \"The Chevrolet Camaro SS, seven years after it died, Bumblebee brought it back.\""
+    },
+    {
+      "shot": 33,
+      "time": "0:44-0:46",
+      "dialogue": "SPEAKER: \"The Chevrolet Camaro SS, seven years after it died, Bumblebee brought it back.\" SPEAKER: \"The Cadillac CTS-V, a luxury sedan that lapped the Nurburgring in under eight minutes.\""
+    },
+    {
+      "shot": 34,
+      "time": "0:46-0:47",
+      "dialogue": "SPEAKER: \"The Cadillac CTS-V, a luxury sedan that lapped the Nurburgring in under eight minutes.\""
+    },
+    {
+      "shot": 35,
+      "time": "0:47-0:50",
+      "dialogue": "SPEAKER: \"The Cadillac CTS-V, a luxury sedan that lapped the Nurburgring in under eight minutes.\""
+    },
+    {
+      "shot": 36,
+      "time": "0:50-0:51",
+      "dialogue": "SPEAKER: \"The Cadillac CTS-V, a luxury sedan that lapped the Nurburgring in under eight minutes.\" SPEAKER: \"The Nissan 370-Z, the first manual car in the world that blips the throttle for you.\""
+    },
+    {
+      "shot": 37,
+      "time": "0:51-0:51",
+      "dialogue": "SPEAKER: \"The Nissan 370-Z, the first manual car in the world that blips the throttle for you.\""
+    },
+    {
+      "shot": 38,
+      "time": "0:51-0:53",
+      "dialogue": "SPEAKER: \"The Nissan 370-Z, the first manual car in the world that blips the throttle for you.\""
+    },
+    {
+      "shot": 39,
+      "time": "0:53-0:55",
+      "dialogue": "SPEAKER: \"The Nissan 370-Z, the first manual car in the world that blips the throttle for you.\""
+    },
+    {
+      "shot": 40,
+      "time": "0:55-0:57",
+      "dialogue": "SPEAKER: \"The Nissan 370-Z, the first manual car in the world that blips the throttle for you.\" SPEAKER: \"The Lamborghini Mercilago Super Veloce, a V12, 670 horsepower, and 100 kilos thrown in\""
+    },
+    {
+      "shot": 41,
+      "time": "0:57-1:00",
+      "dialogue": "SPEAKER: \"The Lamborghini Mercilago Super Veloce, a V12, 670 horsepower, and 100 kilos thrown in\""
+    },
+    {
+      "shot": 42,
+      "time": "1:00-1:02",
+      "dialogue": "SPEAKER: \"The Lamborghini Mercilago Super Veloce, a V12, 670 horsepower, and 100 kilos thrown in\" SPEAKER: \"the trash.\""
+    },
+    {
+      "shot": 43,
+      "time": "1:02-1:04",
+      "dialogue": "SPEAKER: \"the trash.\" SPEAKER: \"The Aston Martin 177, 750 horsepower, over a million pounds, and the name tells you\""
+    },
+    {
+      "shot": 44,
+      "time": "1:04-1:05",
+      "dialogue": "SPEAKER: \"The Aston Martin 177, 750 horsepower, over a million pounds, and the name tells you\""
+    },
+    {
+      "shot": 45,
+      "time": "1:05-1:07",
+      "dialogue": "SPEAKER: \"The Aston Martin 177, 750 horsepower, over a million pounds, and the name tells you\""
+    },
+    {
+      "shot": 46,
+      "time": "1:07-1:08",
+      "dialogue": "SPEAKER: \"The Aston Martin 177, 750 horsepower, over a million pounds, and the name tells you\" SPEAKER: \"how many they built, and the Ford Focus RS, 300 horsepower, all of it through the front\""
+    },
+    {
+      "shot": 47,
+      "time": "1:08-1:09",
+      "dialogue": "SPEAKER: \"how many they built, and the Ford Focus RS, 300 horsepower, all of it through the front\""
+    },
+    {
+      "shot": 48,
+      "time": "1:09-1:10",
+      "dialogue": "SPEAKER: \"how many they built, and the Ford Focus RS, 300 horsepower, all of it through the front\""
+    },
+    {
+      "shot": 49,
+      "time": "1:10-1:12",
+      "dialogue": "SPEAKER: \"how many they built, and the Ford Focus RS, 300 horsepower, all of it through the front\""
+    },
+    {
+      "shot": 50,
+      "time": "1:12-1:14",
+      "dialogue": "SPEAKER: \"how many they built, and the Ford Focus RS, 300 horsepower, all of it through the front\" SPEAKER: \"wheels.\" SPEAKER: \"Good luck!\""
+    },
+    {
+      "shot": 51,
+      "time": "1:14-1:15",
+      "dialogue": "SPEAKER: \"Good luck!\" SPEAKER: \"10 Legends?\""
+    },
+    {
+      "shot": 52,
+      "time": "1:15-1:17",
+      "dialogue": "SPEAKER: \"10 Legends?\" SPEAKER: \"One parking spot.\" SPEAKER: \"Me?\""
+    },
+    {
+      "shot": 53,
+      "time": "1:17-1:19",
+      "dialogue": "SPEAKER: \"Me?\" SPEAKER: \"I'm taking the LFA, because nothing else on this list sounds like that.\""
+    },
+    {
+      "shot": 54,
+      "time": "1:19-1:21",
+      "dialogue": "SPEAKER: \"I'm taking the LFA, because nothing else on this list sounds like that.\" SPEAKER: \"But it's your garage, and your birth year, so which one are you taking?\""
+    },
+    {
+      "shot": 55,
+      "time": "1:21-1:23",
+      "dialogue": "SPEAKER: \"But it's your garage, and your birth year, so which one are you taking?\" SPEAKER: \"Tell me your year in the comments.\""
+    },
+    {
+      "shot": 56,
+      "time": "1:23-1:24",
+      "dialogue": "SPEAKER: \"Tell me your year in the comments.\""
+    },
+    {
+      "shot": 57,
+      "time": "1:24-1:24",
+      "dialogue": "SPEAKER: \"Tell me your year in the comments.\""
+    },
+    {
+      "shot": 58,
+      "time": "1:24-1:24",
+      "dialogue": "SPEAKER: \"Tell me your year in the comments.\""
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "ref": "ref_05",
+  "source": "https://youtube.com/shorts/n9QD0mrIZ1M",
+  "title": "How a drivable LEGO Bugatti works explained in a simple way",
+  "duration": 77.6,
+  "dimensions": "720x1280 (9:16 vertical)",
+  "shots_count": 40,
+  "pacing": {
+    "shots": 40,
+    "cuts_per_minute": 30.1,
+    "average_shot_seconds": 1.94,
+    "median_shot_seconds": 1.33,
+    "shortest_shot_seconds": 0.37,
+    "longest_shot_seconds": 6.77,
+    "first_cut_at_seconds": 5.07,
+    "pace": "Fast",
+    "cuts_per_10s_window": [
+      3,
+      2,
+      3,
+      8,
+      7,
+      7,
+      6,
+      3
+    ],
+    "words_per_minute": 213,
+    "speech_share_of_runtime": 1.0,
+    "hook": {
+      "seconds": 3.0,
+      "shots": 1,
+      "words_spoken": 20,
+      "first_spoken_line": "If you build a Bugatti out of a million Lego pieces,",
+      "first_words_at_seconds": 0.0,
+      "on_screen_text": null,
+      "opening_frame": null
+    }
+  },
+  "transcript": "If you build a Bugatti out of a million Lego pieces, you've built a Lego car you can actually drive, but the rule is simple, no glue. And square plastic bricks don't bend, while a Bugatti is all curves. So you click together thousands of tiny triangles, edge-to-edge, like the scales on a fish. The whole skin curves by itself. This is the body, but now it weighs 3,300 pounds, and the bricks at the bottom would be crushed. So you hide a steel frame underneath and let the Lego shell sit on top. This is the frame, but a real Bugatti has 1500 horsepower, and Lego doesn't sell an engine. So, you take the little toy motor from a Lego set. You pack 96 of them into one block. Then you build 24 blocks. This is the engine, 2,304 motors, making about 5 horsepower together. But every motor wants to spin on its own. So, you link them with more than 4,000 Lego gears, and a steel chain to the rear wheels. But plastic wheels would fall apart on a real road. So, you bolt on real Bugatti wheels. Now, you sit down with a friend beside you and press the pedal. all the motors whine at once, like a swarm of bees, and the car rolls down the test track at 12 miles an hour. Then, the rear-wing rises, just like on the real one. Add Lego headlights that really work, a Lego speedometer, and a sticker that says batteries not included. Look at you! You just built the Lego Bugatti Shiraun. It took 13,000 hours, and it still has no cup holder.",
+  "shots": [
+    {
+      "shot": 1,
+      "time": "0:00-0:05",
+      "dialogue": "SPEAKER: \"If you build a Bugatti out of a million Lego pieces,\" SPEAKER: \"you've built a Lego car you can actually drive,\" SPEAKER: \"but the rule is simple, no glue.\""
+    },
+    {
+      "shot": 2,
+      "time": "0:05-0:06",
+      "dialogue": "SPEAKER: \"but the rule is simple, no glue.\""
+    },
+    {
+      "shot": 3,
+      "time": "0:06-0:07",
+      "dialogue": "SPEAKER: \"but the rule is simple, no glue.\" SPEAKER: \"And square plastic bricks don't bend, while a Bugatti is all curves.\""
+    },
+    {
+      "shot": 4,
+      "time": "0:07-0:10",
+      "dialogue": "SPEAKER: \"And square plastic bricks don't bend, while a Bugatti is all curves.\""
+    },
+    {
+      "shot": 5,
+      "time": "0:10-0:15",
+      "dialogue": "SPEAKER: \"And square plastic bricks don't bend, while a Bugatti is all curves.\" SPEAKER: \"So you click together thousands of tiny triangles,\" SPEAKER: \"edge-to-edge, like the scales on a fish.\" SPEAKER: \"The whole skin curves by itself.\""
+    },
+    {
+      "shot": 6,
+      "time": "0:15-0:21",
+      "dialogue": "SPEAKER: \"The whole skin curves by itself.\" SPEAKER: \"This is the body, but now it weighs 3,300 pounds,\" SPEAKER: \"and the bricks at the bottom would be crushed.\""
+    },
+    {
+      "shot": 7,
+      "time": "0:21-0:27",
+      "dialogue": "SPEAKER: \"and the bricks at the bottom would be crushed.\" SPEAKER: \"So you hide a steel frame underneath\" SPEAKER: \"and let the Lego shell sit on top.\" SPEAKER: \"This is the frame, but a real Bugatti has 1500 horsepower,\""
+    },
+    {
+      "shot": 8,
+      "time": "0:27-0:28",
+      "dialogue": "SPEAKER: \"This is the frame, but a real Bugatti has 1500 horsepower,\""
+    },
+    {
+      "shot": 9,
+      "time": "0:28-0:30",
+      "dialogue": "SPEAKER: \"This is the frame, but a real Bugatti has 1500 horsepower,\" SPEAKER: \"and Lego doesn't sell an engine. So, you take the little toy motor from a Lego set.\""
+    },
+    {
+      "shot": 10,
+      "time": "0:30-0:31",
+      "dialogue": "SPEAKER: \"and Lego doesn't sell an engine. So, you take the little toy motor from a Lego set.\""
+    },
+    {
+      "shot": 11,
+      "time": "0:31-0:32",
+      "dialogue": "SPEAKER: \"and Lego doesn't sell an engine. So, you take the little toy motor from a Lego set.\""
+    },
+    {
+      "shot": 12,
+      "time": "0:32-0:33",
+      "dialogue": "SPEAKER: \"and Lego doesn't sell an engine. So, you take the little toy motor from a Lego set.\" SPEAKER: \"You pack 96 of them into one block. Then you build 24 blocks.\""
+    },
+    {
+      "shot": 13,
+      "time": "0:33-0:33",
+      "dialogue": "SPEAKER: \"You pack 96 of them into one block. Then you build 24 blocks.\""
+    },
+    {
+      "shot": 14,
+      "time": "0:33-0:35",
+      "dialogue": "SPEAKER: \"You pack 96 of them into one block. Then you build 24 blocks.\""
+    },
+    {
+      "shot": 15,
+      "time": "0:35-0:37",
+      "dialogue": "SPEAKER: \"You pack 96 of them into one block. Then you build 24 blocks.\" SPEAKER: \"This is the engine, 2,304 motors, making about 5 horsepower together.\""
+    },
+    {
+      "shot": 16,
+      "time": "0:37-0:38",
+      "dialogue": "SPEAKER: \"This is the engine, 2,304 motors, making about 5 horsepower together.\""
+    },
+    {
+      "shot": 17,
+      "time": "0:38-0:40",
+      "dialogue": "SPEAKER: \"This is the engine, 2,304 motors, making about 5 horsepower together.\""
+    },
+    {
+      "shot": 18,
+      "time": "0:40-0:42",
+      "dialogue": "SPEAKER: \"This is the engine, 2,304 motors, making about 5 horsepower together.\""
+    },
+    {
+      "shot": 19,
+      "time": "0:42-0:42",
+      "dialogue": "SPEAKER: \"This is the engine, 2,304 motors, making about 5 horsepower together.\" SPEAKER: \"But every motor wants to spin on its own. So, you link them with more than 4,000 Lego gears,\""
+    },
+    {
+      "shot": 20,
+      "time": "0:42-0:44",
+      "dialogue": "SPEAKER: \"But every motor wants to spin on its own. So, you link them with more than 4,000 Lego gears,\""
+    },
+    {
+      "shot": 21,
+      "time": "0:44-0:44",
+      "dialogue": "SPEAKER: \"But every motor wants to spin on its own. So, you link them with more than 4,000 Lego gears,\""
+    },
+    {
+      "shot": 22,
+      "time": "0:44-0:47",
+      "dialogue": "SPEAKER: \"But every motor wants to spin on its own. So, you link them with more than 4,000 Lego gears,\" SPEAKER: \"and a steel chain to the rear wheels. But plastic wheels would fall apart on a real road.\""
+    },
+    {
+      "shot": 23,
+      "time": "0:47-0:48",
+      "dialogue": "SPEAKER: \"and a steel chain to the rear wheels. But plastic wheels would fall apart on a real road.\""
+    },
+    {
+      "shot": 24,
+      "time": "0:48-0:50",
+      "dialogue": "SPEAKER: \"and a steel chain to the rear wheels. But plastic wheels would fall apart on a real road.\""
+    },
+    {
+      "shot": 25,
+      "time": "0:50-0:51",
+      "dialogue": "SPEAKER: \"and a steel chain to the rear wheels. But plastic wheels would fall apart on a real road.\" SPEAKER: \"So, you bolt on real Bugatti wheels. Now, you sit down with a friend beside you and press the pedal.\""
+    },
+    {
+      "shot": 26,
+      "time": "0:51-0:53",
+      "dialogue": "SPEAKER: \"So, you bolt on real Bugatti wheels. Now, you sit down with a friend beside you and press the pedal.\""
+    },
+    {
+      "shot": 27,
+      "time": "0:53-0:54",
+      "dialogue": "SPEAKER: \"So, you bolt on real Bugatti wheels. Now, you sit down with a friend beside you and press the pedal.\""
+    },
+    {
+      "shot": 28,
+      "time": "0:54-0:55",
+      "dialogue": "SPEAKER: \"So, you bolt on real Bugatti wheels. Now, you sit down with a friend beside you and press the pedal.\""
+    },
+    {
+      "shot": 29,
+      "time": "0:55-0:57",
+      "dialogue": "SPEAKER: \"So, you bolt on real Bugatti wheels. Now, you sit down with a friend beside you and press the pedal.\" SPEAKER: \"all the motors whine at once, like a swarm of bees, and the car rolls down the test track\""
+    },
+    {
+      "shot": 30,
+      "time": "0:57-0:58",
+      "dialogue": "SPEAKER: \"all the motors whine at once, like a swarm of bees, and the car rolls down the test track\""
+    },
+    {
+      "shot": 31,
+      "time": "0:58-1:01",
+      "dialogue": "SPEAKER: \"all the motors whine at once, like a swarm of bees, and the car rolls down the test track\""
+    },
+    {
+      "shot": 32,
+      "time": "1:01-1:03",
+      "dialogue": "SPEAKER: \"all the motors whine at once, like a swarm of bees, and the car rolls down the test track\" SPEAKER: \"at 12 miles an hour. Then, the rear-wing rises, just like on the real one. Add Lego headlights\""
+    },
+    {
+      "shot": 33,
+      "time": "1:03-1:05",
+      "dialogue": "SPEAKER: \"at 12 miles an hour. Then, the rear-wing rises, just like on the real one. Add Lego headlights\""
+    },
+    {
+      "shot": 34,
+      "time": "1:05-1:07",
+      "dialogue": "SPEAKER: \"at 12 miles an hour. Then, the rear-wing rises, just like on the real one. Add Lego headlights\" CHILD: \"that really work, a Lego speedometer, and a sticker that says batteries not included. Look at you!\""
+    },
+    {
+      "shot": 35,
+      "time": "1:07-1:08",
+      "dialogue": "CHILD: \"that really work, a Lego speedometer, and a sticker that says batteries not included. Look at you!\""
+    },
+    {
+      "shot": 36,
+      "time": "1:08-1:09",
+      "dialogue": "CHILD: \"that really work, a Lego speedometer, and a sticker that says batteries not included. Look at you!\""
+    },
+    {
+      "shot": 37,
+      "time": "1:09-1:10",
+      "dialogue": "CHILD: \"that really work, a Lego speedometer, and a sticker that says batteries not included. Look at you!\""
+    },
+    {
+      "shot": 38,
+      "time": "1:10-1:15",
+      "dialogue": "CHILD: \"that really work, a Lego speedometer, and a sticker that says batteries not included. Look at you!\" SPEAKER: \"You just built the Lego Bugatti Shiraun. It took 13,000 hours, and it still has no cup holder.\""
+    },
+    {
+      "shot": 39,
+      "time": "1:15-1:16",
+      "dialogue": "SPEAKER: \"You just built the Lego Bugatti Shiraun. It took 13,000 hours, and it still has no cup holder.\""
+    },
+    {
+      "shot": 40,
+      "time": "1:16-1:17",
+      "dialogue": "SPEAKER: \"You just built the Lego Bugatti Shiraun. It took 13,000 hours, and it still has no cup holder.\""
+    }
+  ]
+}

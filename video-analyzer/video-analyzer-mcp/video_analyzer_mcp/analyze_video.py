@@ -390,6 +390,8 @@ def _ytdlp_download(url: str, output_path: str, proxy: Optional[str],
         cmd += ["--proxy", _sticky_proxy(proxy)]
     if cookies_file and os.path.exists(cookies_file):
         cmd += ["--cookies", cookies_file]
+    if not shutil.which("deno") and shutil.which("node"):
+        cmd += ["--js-runtimes", "node", "--remote-components", "ejs:github"]
     result = subprocess.run(cmd + [url], capture_output=True, text=True)
     title = next((l.strip() for l in result.stdout.splitlines() if l.strip()), "video")
     error = _ytdlp_error(result.stderr) if result.returncode != 0 else ""
